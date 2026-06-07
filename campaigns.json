@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "name": "Welcome Discount",
+    "customer_type": "REGULAR",
+    "min_order_amount": 50,
+    "priority": 10,
+    "discount_value": 15,
+    "current_usage": 0,
+    "max_usage": 100,
+    "status": "ACTIVE"
+  }
+]
